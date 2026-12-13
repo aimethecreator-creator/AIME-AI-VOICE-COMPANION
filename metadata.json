@@ -1,0 +1,6 @@
+{
+  "name": "AIMÈ AI",
+  "description": "Offline native Android voice companion powered by llama.cpp and sherpa-onnx, optimized for 2GB RAM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
